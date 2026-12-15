@@ -555,8 +555,48 @@
             </div>
         </div>
 
-        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
-            <!-- Rendered via JS -->
+        <div class="flex-1 overflow-y-auto">
+            <div id="cart-items-container" class="p-6 space-y-4">
+                <!-- Rendered via JS -->
+            </div>
+
+            <!-- Checkout details (submitted to Netlify Forms as "pink-theory-orders") -->
+            <form id="checkout-form" onsubmit="checkoutOrder(event)" class="hidden px-6 pb-6 space-y-3" novalidate>
+                <div class="flex items-center gap-2 pt-1">
+                    <i data-lucide="user-round" class="w-4 h-4 text-petal-600"></i>
+                    <h4 class="font-display text-lg font-bold text-ink">Your Details</h4>
+                </div>
+                <p class="hidden" aria-hidden="true">
+                    <label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+                </p>
+                <input type="text" name="name" required autocomplete="name" placeholder="Full Name" class="w-full bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500">
+                <input type="email" name="email" required autocomplete="email" placeholder="Email Address" class="w-full bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500">
+                <input type="tel" name="phone" required autocomplete="tel" placeholder="Phone Number" class="w-full bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500">
+
+                <div class="flex items-center gap-2 pt-2">
+                    <i data-lucide="truck" class="w-4 h-4 text-petal-600"></i>
+                    <h4 class="font-display text-lg font-bold text-ink">Delivery</h4>
+                </div>
+                <div class="grid grid-cols-2 gap-2 text-xs font-bold">
+                    <label class="flex items-center gap-2 bg-petal-50/70 border border-petal-200 rounded-xl px-3 py-2.5 cursor-pointer has-[:checked]:border-petal-500 has-[:checked]:bg-petal-100/70">
+                        <input type="radio" name="delivery_method" value="Shipping" checked onchange="updateDeliveryFields()" class="accent-petal-500">
+                        <span>Ship to Me</span>
+                    </label>
+                    <label class="flex items-center gap-2 bg-petal-50/70 border border-petal-200 rounded-xl px-3 py-2.5 cursor-pointer has-[:checked]:border-petal-500 has-[:checked]:bg-petal-100/70">
+                        <input type="radio" name="delivery_method" value="Local Pickup" onchange="updateDeliveryFields()" class="accent-petal-500">
+                        <span>Local Pickup</span>
+                    </label>
+                </div>
+                <div id="shipping-fields" class="space-y-3">
+                    <input type="text" name="delivery_address" required autocomplete="street-address" placeholder="Street Address" class="w-full bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500">
+                    <div class="grid grid-cols-5 gap-2">
+                        <input type="text" name="delivery_city" required autocomplete="address-level2" placeholder="City" class="col-span-2 bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500 min-w-0">
+                        <input type="text" name="delivery_state" required autocomplete="address-level1" placeholder="State" class="col-span-1 bg-petal-50/70 border border-petal-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-petal-500 min-w-0">
+                        <input type="text" name="delivery_zip" required autocomplete="postal-code" placeholder="ZIP" class="col-span-2 bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500 min-w-0">
+                    </div>
+                </div>
+                <textarea name="delivery_notes" rows="2" placeholder="Delivery notes or event date (optional)" class="w-full bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500 resize-none"></textarea>
+            </form>
         </div>
 
         <div class="p-6 border-t border-petal-200 bg-white space-y-4">
@@ -580,12 +620,33 @@
                 </div>
             </div>
 
-            <button onclick="checkoutOrder()" class="w-full bg-petal-500 hover:bg-petal-600 text-white font-bold py-4 rounded-full shadow-md transition-all flex items-center justify-center gap-2">
-                <span>Checkout Custom Order</span>
+            <button type="submit" form="checkout-form" id="checkout-btn" class="w-full bg-petal-500 hover:bg-petal-600 disabled:opacity-60 disabled:cursor-wait text-white font-bold py-4 rounded-full shadow-md transition-all flex items-center justify-center gap-2">
+                <span id="checkout-btn-label">Checkout Custom Order</span>
                 <i data-lucide="arrow-right" class="w-4 h-4"></i>
             </button>
         </div>
     </aside>
+
+    <!-- Hidden form so Netlify detects "pink-theory-orders" at deploy time. Field names must match what checkoutOrder() submits. -->
+    <form name="pink-theory-orders" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+        <input type="hidden" name="form-name" value="pink-theory-orders">
+        <input type="text" name="bot-field">
+        <input type="text" name="name">
+        <input type="email" name="email">
+        <input type="tel" name="phone">
+        <textarea name="items"></textarea>
+        <input type="text" name="item_count">
+        <input type="text" name="delivery_method">
+        <input type="text" name="delivery_address">
+        <input type="text" name="delivery_city">
+        <input type="text" name="delivery_state">
+        <input type="text" name="delivery_zip">
+        <textarea name="delivery_notes"></textarea>
+        <input type="text" name="promo_code">
+        <input type="text" name="subtotal">
+        <input type="text" name="discount">
+        <input type="text" name="total">
+    </form>
 
     <!-- Custom Toast Notification Banner -->
     <div id="toast-banner" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-ink text-shell px-5 py-3.5 rounded-full shadow-xl border border-petal-400/30 flex items-center gap-3 text-xs sm:text-sm font-medium opacity-0 pointer-events-none transition-all duration-300 translate-y-4">
@@ -975,6 +1036,12 @@
             }
         }
 
+        function getCartTotals() {
+            const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+            const discount = promoApplied ? subtotal * 0.15 : 0;
+            return { subtotal, discount, total: subtotal - discount };
+        }
+
         function renderCart() {
             const container = document.getElementById('cart-items-container');
             const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
@@ -988,7 +1055,7 @@
 
             if (cart.length === 0) {
                 container.innerHTML = `
-                    <div class="h-full flex flex-col items-center justify-center text-center py-12 px-4">
+                    <div class="flex flex-col items-center justify-center text-center py-16 px-4">
                         <div class="w-16 h-16 rounded-full bg-petal-100 text-petal-500 flex items-center justify-center mb-4">
                             <i data-lucide="sparkles" class="w-7 h-7"></i>
                         </div>
@@ -1020,9 +1087,9 @@
                 `).join('');
             }
 
-            const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-            const discount = promoApplied ? subtotal * 0.15 : 0;
-            const total = subtotal - discount;
+            document.getElementById('checkout-form').classList.toggle('hidden', cart.length === 0);
+
+            const { subtotal, discount, total } = getCartTotals();
 
             document.getElementById('cart-subtotal').textContent = `$${subtotal.toFixed(2)}`;
             const discountRow = document.getElementById('discount-row');
@@ -1054,16 +1121,96 @@
             }
         }
 
-        function checkoutOrder() {
+        function updateDeliveryFields() {
+            const form = document.getElementById('checkout-form');
+            const isShipping = form.elements.delivery_method.value === 'Shipping';
+            document.getElementById('shipping-fields').classList.toggle('hidden', !isShipping);
+            ['delivery_address', 'delivery_city', 'delivery_state', 'delivery_zip'].forEach(name => {
+                form.elements[name].required = isShipping;
+            });
+        }
+
+        function describeCartItems() {
+            return cart.map((item, idx) => {
+                const parts = [`${idx + 1}. ${item.title}`, item.subtitle];
+                if (item.engraving) parts.push(`Engraving: "${item.engraving}"`);
+                parts.push(`Qty ${item.qty} x $${item.price.toFixed(2)} = $${(item.price * item.qty).toFixed(2)}`);
+                return parts.join(' | ');
+            }).join('\n');
+        }
+
+        let checkoutInFlight = false;
+
+        async function checkoutOrder(e) {
+            e.preventDefault();
+            if (checkoutInFlight) return;
             if (cart.length === 0) {
                 showToast('Add a lip gloss or balm to your bag first!');
                 return;
             }
-            cart = [];
-            promoApplied = false;
-            renderCart();
-            toggleCart(false);
-            showToast('Order received! Our lab is pouring your custom tubes.');
+
+            const form = e.target;
+            updateDeliveryFields();
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                showToast('Please fill in your contact and delivery details.');
+                return;
+            }
+
+            const isShipping = form.elements.delivery_method.value === 'Shipping';
+            const { subtotal, discount, total } = getCartTotals();
+            const field = name => form.elements[name].value.trim();
+
+            const body = new URLSearchParams({
+                'form-name': 'pink-theory-orders',
+                'bot-field': form.elements['bot-field'].value,
+                name: field('name'),
+                email: field('email'),
+                phone: field('phone'),
+                items: describeCartItems(),
+                item_count: String(cart.reduce((sum, item) => sum + item.qty, 0)),
+                delivery_method: form.elements.delivery_method.value,
+                delivery_address: isShipping ? field('delivery_address') : '',
+                delivery_city: isShipping ? field('delivery_city') : '',
+                delivery_state: isShipping ? field('delivery_state') : '',
+                delivery_zip: isShipping ? field('delivery_zip') : '',
+                delivery_notes: field('delivery_notes'),
+                promo_code: promoApplied ? 'PINKTUBE15' : '',
+                subtotal: `$${subtotal.toFixed(2)}`,
+                discount: `$${discount.toFixed(2)}`,
+                total: `$${total.toFixed(2)}`
+            });
+
+            const btn = document.getElementById('checkout-btn');
+            const label = document.getElementById('checkout-btn-label');
+            checkoutInFlight = true;
+            btn.disabled = true;
+            label.textContent = 'Sending Order...';
+
+            try {
+                const res = await fetch('/', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: body.toString()
+                });
+                if (!res.ok) throw new Error(`Order submission failed (${res.status})`);
+
+                cart = [];
+                promoApplied = false;
+                document.getElementById('promo-input').value = '';
+                form.reset();
+                updateDeliveryFields();
+                renderCart();
+                toggleCart(false);
+                showToast('Order received! Our lab is pouring your custom tubes.');
+            } catch (err) {
+                console.error(err);
+                showToast("Sorry, we couldn't send your order. Please try again.");
+            } finally {
+                checkoutInFlight = false;
+                btn.disabled = false;
+                label.textContent = 'Checkout Custom Order';
+            }
         }
 
         function submitPartyInquiry(e) {

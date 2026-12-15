@@ -208,6 +208,7 @@
             <!-- Center Links -->
             <nav class="hidden md:flex items-center gap-7 text-xs font-bold uppercase tracking-wider text-mauve">
                 <a href="#lab" class="hover:text-petal-600 transition-colors">Get Your Signature Flavor</a>
+                <a href="#recipes" class="hover:text-petal-600 transition-colors">30 Gloss Recipes</a>
                 <a href="#lab" class="hover:text-petal-600 transition-colors">Buy a Gift</a>
                 <a href="#parties" class="hover:text-petal-600 transition-colors">Party Merch</a>
             </nav>
@@ -289,231 +290,26 @@
         </div>
     </section>
 
-    <!-- REDESIGNED INTERACTIVE MIXING STUDIO -->
-    <section id="lab" class="py-6 sm:py-12 px-4 sm:px-6 max-w-6xl mx-auto">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
+    <!-- 30 UNIQUE LIP GLOSS RECIPES MENU -->
+    <section id="recipes" class="py-8 sm:py-12 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div class="frosted-panel border border-white/95 rounded-[2.75rem] p-6 sm:p-10 shadow-coastal relative overflow-hidden">
+            <div class="absolute inset-3.5 rounded-[2.25rem] border border-petal-200/50 pointer-events-none"></div>
 
-            <!-- Left Column: Live Studio Pedestal (5 cols) -->
-            <div class="lg:col-span-5 lg:sticky lg:top-24 frosted-panel border border-white/95 rounded-[2.5rem] p-6 sm:p-8 shadow-coastal">
-                <!-- Top Tag & Price Pill -->
-                <div class="flex items-center justify-between">
-                    <span id="preview-formula-tag" class="bg-petal-100/90 border border-petal-200/70 text-petal-700 text-[11px] font-mono font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
-                        Mirror-Shine Gloss
-                    </span>
-                    <span id="preview-price" class="font-mono text-xl font-bold text-ink">$18.00</span>
-                </div>
-
-                <!-- Circular Coastal Stage for Live Tube -->
-                <div class="relative my-6 py-8 rounded-[2.25rem] bg-gradient-to-b from-petal-100/80 via-shell to-petal-50/90 border border-petal-200/70 shadow-inner flex flex-col items-center justify-center overflow-hidden">
-                    <!-- Decorative Orbiting Sun Rings -->
-                    <div class="w-56 h-56 rounded-full border border-dashed border-petal-300/60 absolute pointer-events-none spin-orbit"></div>
-                    <div class="w-72 h-72 rounded-full border border-petal-200/50 absolute pointer-events-none"></div>
-
-                    <!-- Tube Shape Pill -->
-                    <div class="relative z-10 mb-4 inline-flex items-center gap-1.5 bg-white/95 border border-petal-200 px-4 py-1 rounded-full text-xs font-bold text-ink shadow-xs">
-                        <span id="preview-shape-label">Lip Tube</span>
-                    </div>
-
-                    <!-- Realistic 3D Floating Tube Visual -->
-                    <div id="tube-assembly" class="relative z-10 flex flex-col items-center float-tube transition-all duration-300 select-none">
-                        <!-- Tall Smooth Matte Off-White Cylindrical Cap (Matching Photo) -->
-                        <div id="tube-cap" class="w-[4.6rem] h-24 rounded-t-lg rounded-b-[2px] tube-cap-3d relative overflow-hidden transition-all duration-300 flex flex-col items-center justify-end pb-1">
-                            <!-- Subtle Soft Vertical Highlight -->
-                            <div class="absolute inset-y-0 left-4 w-2 bg-white/70 blur-[0.5px] pointer-events-none"></div>
-                        </div>
-
-                        <!-- Flush Acrylic Seam Ring -->
-                        <div id="tube-rim" class="w-[4.6rem] h-[2px] tube-collar-3d relative z-10 transition-all duration-300"></div>
-
-                        <!-- Thick-Walled Clear Acrylic Cylinder with Inner Gloss Well -->
-                        <div id="tube-body-outer" class="w-[4.6rem] h-48 rounded-b-lg bg-white/55 backdrop-blur-xs border-x-[5px] border-t-[2px] border-b-[14px] border-white/80 shadow-xl relative flex flex-col items-center justify-between overflow-hidden transition-all duration-300">
-                            <!-- Inner Colored Gloss Chamber -->
-                            <div id="tube-body" class="w-full h-full tube-cylinder-shading gloss-sheen relative flex flex-col items-center justify-between py-3.5 px-1.5 transition-all duration-300 overflow-hidden" style="background-color: #F472B6;">
-                                <!-- Thick Glass Wall Vertical Specular Reflections -->
-                                <div class="absolute inset-y-0 left-1.5 w-1.5 bg-gradient-to-b from-white/85 via-white/50 to-white/75 pointer-events-none z-20"></div>
-                                <div class="absolute inset-y-0 right-1.5 w-1 bg-white/55 pointer-events-none z-20"></div>
-
-                                <!-- Internal Clear Wand Stem & Plush Doe-Foot Applicator -->
-                                <div id="wand-internals" class="absolute inset-x-0 top-0 bottom-3 flex flex-col items-center pointer-events-none z-0 opacity-40 transition-opacity duration-300">
-                                    <div class="w-2 h-28 bg-gradient-to-r from-white/80 via-white/35 to-black/10 rounded-b-full"></div>
-                                    <div class="w-4 h-7 -mt-0.5 rounded-t-sm rounded-b-full bg-white/90 shadow-inner"></div>
-                                </div>
-
-                                <!-- Top Brand Stamp -->
-                                <div class="z-10 flex flex-col items-center">
-                                    <span id="tube-brand-label" class="text-[7.5px] font-mono font-bold uppercase tracking-[0.2em] text-white/95 drop-shadow-xs">PINK THEORY</span>
-                                </div>
-
-                                <!-- Vertical Custom Engraved / Printed Name -->
-                                <div class="z-10 my-auto flex items-center justify-center">
-                                    <span id="tube-engraving-text" class="-rotate-90 block whitespace-nowrap font-display italic font-bold text-[17px] tracking-wider text-white drop-shadow-xs">
-                                        YOUR NAME
-                                    </span>
-                                </div>
-
-                                <!-- Bottom Volume Label -->
-                                <div class="z-10 flex flex-col items-center">
-                                    <span id="tube-volume-label" class="text-[7px] font-mono uppercase tracking-[0.16em] text-white/90">10 ML</span>
-                                </div>
-
-                                <!-- Crimp Seal Detail (Only Shown for Squeeze Tube) -->
-                                <div id="tube-bottom-detail" class="hidden w-[115%] h-4 -mb-3.5 squeeze-crimp-ridges bg-white/65 border-t border-black/15 z-20 transition-all duration-300"></div>
-                            </div>
-                        </div>
-
-                        <!-- Subtle Mirror Reflection Base (Like Product Photo) -->
-                        <div class="w-[4.4rem] h-3 bg-gradient-to-b from-white/60 to-transparent rounded-b-md border-t border-black/10 opacity-70"></div>
-                        <div class="w-20 h-2.5 bg-ink/12 rounded-full blur-md mt-1"></div>
-                    </div>
-
-                    <!-- Floating Live Swatch Pill -->
-                    <div class="relative z-10 mt-5 bg-white/95 border border-petal-200 rounded-full py-1.5 pl-2 pr-4 shadow-xs flex items-center gap-2.5 max-w-[92%]">
-                        <div id="swatch-blob" class="w-7 h-7 rounded-full border border-black/10 gloss-sheen shrink-0" style="background-color: #F472B6;"></div>
-                        <span id="swatch-shade-name" class="text-xs font-bold text-ink shrink-0">Pink</span>
-                        <span class="text-petal-300 shrink-0">&bull;</span>
-                        <span id="summary-scent-pill" class="text-xs font-medium text-mauve truncate">🍍 Pineapple</span>
-                    </div>
-                </div>
-
-                <!-- Compact Recipe Chip Grid -->
-                <div class="grid grid-cols-2 gap-2.5 text-xs mb-5">
-                    <div class="bg-white/90 border border-petal-200/70 rounded-2xl p-3">
-                        <span class="text-[10px] font-mono uppercase tracking-wider text-mauve block">Base Formula</span>
-                        <span id="summary-base" class="font-bold text-ink mt-0.5 block truncate">Mirror-Shine Gloss</span>
-                    </div>
-                    <div class="bg-white/90 border border-petal-200/70 rounded-2xl p-3">
-                        <span class="text-[10px] font-mono uppercase tracking-wider text-mauve block">Tube Shape</span>
-                        <span id="summary-shape" class="font-bold text-ink mt-0.5 block truncate">Lip Tube</span>
-                    </div>
-                    <div class="bg-white/90 border border-petal-200/70 rounded-2xl p-3">
-                        <span class="text-[10px] font-mono uppercase tracking-wider text-mauve block">Pigment &amp; Flavor</span>
-                        <span id="summary-shade-flavor" class="font-bold text-ink mt-0.5 block truncate">Pink &bull; Pineapple</span>
-                    </div>
-                    <div class="bg-white/90 border border-petal-200/70 rounded-2xl p-3">
-                        <span class="text-[10px] font-mono uppercase tracking-wider text-mauve block">Engraving</span>
-                        <span id="summary-engraving" class="font-mono font-bold text-petal-600 mt-0.5 block truncate">"YOUR NAME"</span>
-                    </div>
-                </div>
-
-                <!-- Add to Bag CTA -->
-                <button onclick="addCustomTubeToBag()" class="w-full bg-gradient-to-r from-ink to-petal-900 hover:from-petal-600 hover:to-petal-500 text-shell font-bold text-sm py-4 px-6 rounded-full shadow-lg transition-all flex items-center justify-center gap-2.5 active:scale-[0.99]">
-                    <i data-lucide="shopping-bag" class="w-4 h-4"></i>
-                    <span>Add Custom Tube &mdash; <span id="cta-price">$18.00</span></span>
-                </button>
+            <div class="relative z-10 text-center max-w-2xl mx-auto mb-8">
+                <span class="inline-flex items-center gap-1.5 bg-petal-100 border border-petal-200/70 text-petal-700 text-[11px] font-mono font-bold uppercase tracking-wider px-3.5 py-1 rounded-full mb-3">
+                    <span>✨</span>
+                    <span>Mix &amp; Match Menu</span>
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink leading-tight">
+                    More Unique Lip Gloss Recipes
+                </h2>
+                <p class="text-xs sm:text-sm text-mauve mt-2">
+                    Tap any of our 30 creative scent combinations below to load that exact recipe right into your Mixing Studio!
+                </p>
             </div>
 
-            <!-- Right Column: Step-by-Step Studio Controls (7 cols) -->
-            <div class="lg:col-span-7 space-y-5">
-
-                <!-- Step 1: Base Formula -->
-                <div class="frosted-panel step-card border border-white/95 rounded-[2.25rem] p-6 sm:p-7 shadow-card">
-                    <div class="flex items-center justify-between mb-4">
-                        <div class="flex items-center gap-3">
-                            <span class="w-8 h-8 rounded-full bg-gradient-to-br from-petal-100 to-petal-200 text-petal-700 font-mono text-xs font-bold flex items-center justify-center border border-white shadow-2xs">01</span>
-                            <h2 class="font-display text-2xl font-bold text-ink">Base Texture</h2>
-                        </div>
-                        <span class="text-xs font-mono text-mauve bg-white/80 px-3 py-1 rounded-full border border-petal-100">$18.00 flat</span>
-                    </div>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                        <button type="button" onclick="selectBase('gloss')" id="btn-base-gloss" class="text-left p-4 rounded-2xl border-2 border-petal-500 bg-petal-50/90 transition-all">
-                            <div class="flex items-center justify-between mb-1">
-                                <span class="font-bold text-ink text-sm">✨ Mirror-Shine Peptide Gloss</span>
-                            </div>
-                            <p class="text-xs text-mauve leading-relaxed">Glassy cushion shine with tri-peptides &amp; squalane. Zero stickiness.</p>
-                        </button>
-
-                        <button type="button" onclick="selectBase('balm')" id="btn-base-balm" class="text-left p-4 rounded-2xl border-2 border-petal-200/80 hover:border-petal-300 bg-white/85 transition-all">
-                            <div class="flex items-center justify-between mb-1">
-                                <span class="font-bold text-ink text-sm">☁️ Whipped Shea Butter Balm</span>
-                            </div>
-                            <p class="text-xs text-mauve leading-relaxed">Cloud-soft, deeply hydrating tinted treatment with shea &amp; murumuru.</p>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Step 2: Pigment Colors -->
-                <div class="frosted-panel step-card border border-white/95 rounded-[2.25rem] p-6 sm:p-7 shadow-card">
-                    <div class="flex items-center justify-between mb-4">
-                        <div class="flex items-center gap-3">
-                            <span class="w-8 h-8 rounded-full bg-gradient-to-br from-petal-100 to-petal-200 text-petal-700 font-mono text-xs font-bold flex items-center justify-center border border-white shadow-2xs">02</span>
-                            <h2 class="font-display text-2xl font-bold text-ink">Pigment Shade</h2>
-                        </div>
-                        <span id="selected-shade-label" class="text-xs font-bold text-petal-700 bg-petal-100 border border-petal-200/60 px-3.5 py-1 rounded-full">Pink</span>
-                    </div>
-
-                    <div id="shade-swatches-grid" class="grid grid-cols-3 sm:grid-cols-5 gap-3">
-                        <!-- Rendered via JS -->
-                    </div>
-
-                    <!-- Custom Color Input for "Other" -->
-                    <div id="custom-pigment-container" class="hidden mt-4 pt-4 border-t border-petal-200/70">
-                        <label for="custom-pigment-input" class="block text-xs font-bold text-ink mb-1.5">Write your custom color:</label>
-                        <input
-                            type="text"
-                            id="custom-pigment-input"
-                            maxlength="30"
-                            placeholder="e.g. Sunset Coral, Berry Wine, Rose Milk..."
-                            oninput="updateCustomPigment(this.value)"
-                            class="w-full bg-white border border-petal-300 focus:border-petal-500 focus:ring-2 focus:ring-petal-200 outline-none rounded-2xl px-4 py-3 text-sm text-ink"
-                        >
-                    </div>
-                </div>
-
-                <!-- Step 3: 18 Flavor Oils -->
-                <div class="frosted-panel step-card border border-white/95 rounded-[2.25rem] p-6 sm:p-7 shadow-card">
-                    <div class="flex items-center justify-between mb-4">
-                        <div class="flex items-center gap-3">
-                            <span class="w-8 h-8 rounded-full bg-gradient-to-br from-petal-100 to-petal-200 text-petal-700 font-mono text-xs font-bold flex items-center justify-center border border-white shadow-2xs">03</span>
-                            <div>
-                                <h2 class="font-display text-2xl font-bold text-ink leading-none">Oil Scent</h2>
-                                <p class="text-[11px] text-mauve mt-1">Blend up to 3 botanical flavor oils</p>
-                            </div>
-                        </div>
-                        <span id="scent-count-badge" class="text-xs font-mono font-bold text-petal-700 bg-petal-100 border border-petal-200/60 px-3 py-1 rounded-full">1/3 Selected</span>
-                    </div>
-                    <div id="scent-options-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
-                        <!-- Rendered via JS -->
-                    </div>
-                </div>
-
-                <!-- Step 4: Lip Tube Shape -->
-                <div class="frosted-panel step-card border border-white/95 rounded-[2.25rem] p-6 sm:p-7 shadow-card">
-                    <div class="flex items-center gap-3 mb-4">
-                        <span class="w-8 h-8 rounded-full bg-gradient-to-br from-petal-100 to-petal-200 text-petal-700 font-mono text-xs font-bold flex items-center justify-center border border-white shadow-2xs">04</span>
-                        <h2 class="font-display text-2xl font-bold text-ink">Lip Tube Shape</h2>
-                    </div>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5" id="shape-options-grid">
-                        <!-- Rendered via JS -->
-                    </div>
-                </div>
-
-                <!-- Step 5: Custom Engraving -->
-                <div class="frosted-panel step-card border border-white/95 rounded-[2.25rem] p-6 sm:p-7 shadow-card">
-                    <div class="flex items-center justify-between mb-3">
-                        <div class="flex items-center gap-3">
-                            <span class="w-8 h-8 rounded-full bg-gradient-to-br from-petal-100 to-petal-200 text-petal-700 font-mono text-xs font-bold flex items-center justify-center border border-white shadow-2xs">05</span>
-                            <h2 class="font-display text-2xl font-bold text-ink">Tube Engraving</h2>
-                        </div>
-                        <span class="text-xs font-bold text-petal-600 bg-petal-50 px-3 py-1 rounded-full border border-petal-200/60">Free</span>
-                    </div>
-                    <p class="text-xs text-mauve mb-3.5">Stamp your name, initials, or nickname onto the tube (up to 14 characters).</p>
-                    <div class="flex flex-col sm:flex-row gap-3">
-                        <input
-                            type="text"
-                            id="engraving-input"
-                            maxlength="14"
-                            placeholder="e.g. SOPHIA, BEACH BABE, XOXO"
-                            oninput="updateEngraving(this.value)"
-                            class="flex-1 bg-white border border-petal-200 focus:border-petal-500 focus:ring-2 focus:ring-petal-200 outline-none rounded-2xl px-4 py-3 text-sm font-mono uppercase tracking-wider text-ink"
-                        >
-                        <div class="flex gap-2">
-                            <button type="button" onclick="quickEngrave('PRINCESS')" class="px-3.5 py-2.5 rounded-2xl bg-petal-100 hover:bg-petal-200 text-petal-800 text-xs font-mono font-bold transition-colors">PRINCESS</button>
-                            <button type="button" onclick="quickEngrave('GLOSSY')" class="px-3.5 py-2.5 rounded-2xl bg-petal-100 hover:bg-petal-200 text-petal-800 text-xs font-mono font-bold transition-colors">GLOSSY</button>
-                            <button type="button" onclick="quickEngrave('SUNSHINE')" class="px-3.5 py-2.5 rounded-2xl bg-petal-100 hover:bg-petal-200 text-petal-800 text-xs font-mono font-bold transition-colors">SUNSHINE</button>
-                        </div>
-                    </div>
-                </div>
-
+            <div id="recipes-grid" class="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                <!-- Rendered via JS -->
             </div>
         </div>
     </section>
@@ -664,6 +460,39 @@
             { id: 'squeeze', name: 'Squeeze Lip Tube', desc: 'Soft-touch squeeze tube with slanted glossy tip' }
         ];
 
+        const GLOSS_RECIPES = [
+            { num: 1, name: 'Pina Colada', scents: ['Pineapple', 'Coconut', 'Vanilla'], tint: 'from-amber-50 to-yellow-50 border-amber-200/80' },
+            { num: 2, name: 'Fruit Salad', scents: ['Banana', 'Orange', 'Peach', 'Strawberry'], tint: 'from-rose-50 to-orange-50 border-rose-200/80' },
+            { num: 3, name: 'Lavender Lemonade', scents: ['Lavender', 'Lemon'], tint: 'from-purple-50 to-yellow-50 border-purple-200/80' },
+            { num: 4, name: 'Buttered Popcorn', scents: ['Butter', 'Cake Batter'], tint: 'from-yellow-50 to-amber-50 border-yellow-200/80' },
+            { num: 5, name: 'Tropical Smoothie', scents: ['Mango', 'Pineapple', 'Coconut', 'Banana'], tint: 'from-emerald-50 to-amber-50 border-emerald-200/80' },
+            { num: 6, name: 'Berry Mint Tea', scents: ['Blueberry', 'Mint', 'Lavender'], tint: 'from-indigo-50 to-teal-50 border-indigo-200/80' },
+            { num: 7, name: 'Creamsicle Twist', scents: ['Orange', 'Vanilla', 'Cake Batter'], tint: 'from-orange-50 to-amber-50 border-orange-200/80' },
+            { num: 8, name: 'Candy Shop', scents: ['Cotton Candy', 'Banana', 'Cherry'], tint: 'from-pink-50 to-rose-50 border-pink-200/80' },
+            { num: 9, name: 'Sunset Breeze', scents: ['Peach', 'Mango', 'Watermelon'], tint: 'from-amber-50 to-rose-50 border-amber-200/80' },
+            { num: 10, name: 'Warm Blueberry Pie', scents: ['Blueberry', 'Butter', 'Vanilla'], tint: 'from-sky-50 to-indigo-50 border-sky-200/80' },
+            { num: 11, name: 'Peachy Keen Mint', scents: ['Peach', 'Mint'], tint: 'from-orange-50 to-emerald-50 border-orange-200/80' },
+            { num: 12, name: 'Summer Punch', scents: ['Watermelon', 'Pineapple', 'Orange', 'Cherry'], tint: 'from-rose-50 to-amber-50 border-rose-200/80' },
+            { num: 13, name: 'Berry Shortcake', scents: ['Cake Batter', 'Strawberry', 'Butter'], tint: 'from-pink-50 to-rose-50 border-pink-200/80' },
+            { num: 14, name: 'Purple Rain', scents: ['Lavender', 'Blueberry', 'Cotton Candy'], tint: 'from-violet-50 to-purple-50 border-violet-200/80' },
+            { num: 15, name: 'Banana Split', scents: ['Banana', 'Cherry', 'Vanilla', 'Butter'], tint: 'from-yellow-50 to-rose-50 border-yellow-200/80' },
+            { num: 16, name: 'Mint Chocolate Chip', scents: ['Mint', 'Butter', 'Vanilla'], tint: 'from-emerald-50 to-teal-50 border-emerald-200/80' },
+            { num: 17, name: 'Coconut Cake', scents: ['Coconut', 'Cake Batter', 'Butter'], tint: 'from-stone-50 to-amber-50 border-stone-200/80' },
+            { num: 18, name: 'Lemony Buttercream', scents: ['Lemon', 'Butter', 'Vanilla'], tint: 'from-yellow-50 to-lime-50 border-yellow-200/80' },
+            { num: 19, name: 'Tropical Cotton Candy', scents: ['Cotton Candy', 'Pineapple', 'Mango'], tint: 'from-fuchsia-50 to-amber-50 border-fuchsia-200/80' },
+            { num: 20, name: 'Berry Splash', scents: ['Raspberry', 'Blueberry', 'Watermelon'], tint: 'from-sky-50 to-pink-50 border-sky-200/80' },
+            { num: 21, name: 'Peachy Coconut', scents: ['Peach', 'Coconut', 'Vanilla'], tint: 'from-orange-50 to-stone-50 border-orange-200/80' },
+            { num: 22, name: 'Mango Tango', scents: ['Mango', 'Orange', 'Lemon'], tint: 'from-amber-50 to-yellow-50 border-amber-200/80' },
+            { num: 23, name: 'Sunset Sorbet', scents: ['Watermelon', 'Mango', 'Raspberry'], tint: 'from-rose-50 to-orange-50 border-rose-200/80' },
+            { num: 24, name: 'Berry Cotton Sugar', scents: ['Strawberry', 'Raspberry', 'Cotton Candy'], tint: 'from-pink-50 to-fuchsia-50 border-pink-200/80' },
+            { num: 25, name: 'Minty Melon', scents: ['Watermelon', 'Mint'], tint: 'from-emerald-50 to-rose-50 border-emerald-200/80' },
+            { num: 26, name: 'Lavender Peach', scents: ['Lavender', 'Peach', 'Vanilla'], tint: 'from-purple-50 to-orange-50 border-purple-200/80' },
+            { num: 27, name: 'Pina Banana', scents: ['Pineapple', 'Coconut', 'Banana'], tint: 'from-yellow-50 to-amber-50 border-yellow-200/80' },
+            { num: 28, name: 'Fruity Cupcake', scents: ['Cake Batter', 'Strawberry', 'Blueberry', 'Lemon'], tint: 'from-rose-50 to-sky-50 border-rose-200/80' },
+            { num: 29, name: 'Citrus Sunset', scents: ['Orange', 'Lemon', 'Peach'], tint: 'from-amber-50 to-orange-50 border-amber-200/80' },
+            { num: 30, name: 'Sweet Berry Butter', scents: ['Blueberry', 'Raspberry', 'Butter', 'Cotton Candy'], tint: 'from-indigo-50 to-pink-50 border-indigo-200/80' }
+        ];
+
         let customState = {
             base: 'gloss',
             shade: SHADES[0],
@@ -680,9 +509,57 @@
         document.addEventListener('DOMContentLoaded', () => {
             lucide.createIcons();
             renderCustomizerControls();
+            renderRecipesMenu();
             updateTubePreview();
             renderCart();
         });
+
+        function renderRecipesMenu() {
+            const grid = document.getElementById('recipes-grid');
+            if (!grid) return;
+            grid.innerHTML = GLOSS_RECIPES.map((rec, idx) => {
+                const ingredientsHtml = rec.scents.map(name => {
+                    const found = SCENTS.find(s => s.name === name);
+                    const icon = found ? found.icon : '✨';
+                    return `
+                        <span class="inline-flex items-center gap-1 bg-white/90 border border-black/5 px-2 py-1 rounded-xl text-[11px] font-bold text-ink shadow-2xs">
+                            <span>${icon}</span>
+                            <span>${name}</span>
+                        </span>
+                    `;
+                }).join('<span class="text-petal-400 font-bold text-xs">+</span>');
+
+                return `
+                    <button type="button" onclick="applyGlossRecipe(${idx})" class="group text-left bg-gradient-to-br ${rec.tint} border-2 rounded-3xl p-4 shadow-xs hover:shadow-md hover:-translate-y-0.5 transition-all flex flex-col justify-between gap-3">
+                        <div class="flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2 min-w-0">
+                                <span class="w-6 h-6 rounded-full bg-white text-petal-700 font-mono text-[11px] font-bold flex items-center justify-center border border-petal-200/80 shrink-0">${rec.num}</span>
+                                <h3 class="font-display font-bold text-base text-ink truncate group-hover:text-petal-600 transition-colors">${rec.name}</h3>
+                            </div>
+                            <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-petal-600 bg-white/90 px-2.5 py-1 rounded-full border border-petal-200/70 shrink-0 group-hover:bg-petal-500 group-hover:text-white transition-colors">Try Mix</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-1.5">
+                            ${ingredientsHtml}
+                        </div>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function applyGlossRecipe(idx) {
+            const rec = GLOSS_RECIPES[idx];
+            if (!rec) return;
+            const mapped = rec.scents
+                .map(name => SCENTS.find(s => s.name === name))
+                .filter(Boolean);
+            if (mapped.length > 0) {
+                customState.scents = mapped;
+                renderCustomizerControls();
+                updateTubePreview();
+                document.getElementById('lab').scrollIntoView({ behavior: 'smooth' });
+                showToast(`✨ Loaded "${rec.name}" recipe into your tube!`);
+            }
+        }
 
         function renderCustomizerControls() {
             const shadeGrid = document.getElementById('shade-swatches-grid');
@@ -709,7 +586,22 @@
 
             const scentBadge = document.getElementById('scent-count-badge');
             if (scentBadge) {
-                scentBadge.textContent = `${customState.scents.length}/3 Selected`;
+                const maxAllowed = Math.max(3, customState.scents.length);
+                scentBadge.textContent = `${customState.scents.length}/${maxAllowed} Selected`;
+            }
+
+            const selectedBar = document.getElementById('selected-scents-bar');
+            if (selectedBar) {
+                selectedBar.innerHTML = customState.scents.map((sc, i) => `
+                    <span class="inline-flex items-center gap-1.5 bg-white border border-petal-300 text-ink text-xs font-bold px-3 py-1 rounded-full shadow-2xs">
+                        <span>${sc.icon}</span>
+                        <span>${sc.name}</span>
+                        ${customState.scents.length > 1 ? `<button type="button" onclick="removeScentByName('${sc.name}')" class="ml-0.5 text-petal-500 hover:text-petal-700 font-mono text-xs leading-none" aria-label="Remove ${sc.name}">&times;</button>` : ''}
+                    </span>
+                `).join('') + (customState.scents.length < 3
+                    ? `<span class="text-[11px] font-mono text-mauve px-2">+ Pick ${3 - customState.scents.length} more</span>`
+                    : `<span class="text-[11px] font-mono text-petal-600 font-bold px-2">Max 3 blended!</span>`
+                );
             }
 
             const shapeGrid = document.getElementById('shape-options-grid');
@@ -775,12 +667,22 @@
                 customState.scents.splice(existingIndex, 1);
             } else {
                 if (customState.scents.length >= 3) {
-                    showToast('You can blend up to 3 oil scents! Deselect one first.');
+                    showToast('You already picked 3 scents! Tap one to remove it first.');
                     return;
                 }
                 customState.scents.push(picked);
             }
 
+            renderCustomizerControls();
+            updateTubePreview();
+        }
+
+        function removeScentByName(name) {
+            if (customState.scents.length <= 1) {
+                showToast('Keep at least 1 oil scent selected!');
+                return;
+            }
+            customState.scents = customState.scents.filter(item => item.name !== name);
             renderCustomizerControls();
             updateTubePreview();
         }

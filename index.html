@@ -304,7 +304,7 @@
                             <h2 class="font-display text-2xl font-bold text-ink">Your Custom Tube</h2>
                         </div>
                         <div class="text-right">
-                            <span id="preview-price" class="font-mono text-2xl font-bold text-ink">$18.00</span>
+                            <span id="preview-price" class="font-mono text-2xl font-bold text-ink">$12.00</span>
                             <span id="preview-formula-tag" class="block text-[11px] font-mono text-petal-600 font-bold">Mirror-Shine Gloss</span>
                         </div>
                     </div>
@@ -374,7 +374,7 @@
                     <!-- Add to Bag CTA -->
                     <button type="button" onclick="addCustomTubeToBag()" class="relative z-10 w-full bg-gradient-to-r from-petal-500 to-petal-600 hover:from-petal-600 hover:to-petal-700 text-white font-bold text-sm py-4 px-6 rounded-full shadow-lg shadow-petal-500/25 transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2.5">
                         <i data-lucide="shopping-bag" class="w-4 h-4"></i>
-                        <span>Add Custom Tube to Bag &mdash; <span id="cta-price">$18.00</span></span>
+                        <span>Add Custom Tube to Bag &mdash; <span id="cta-price">$12.00</span></span>
                     </button>
                 </div>
             </div>
@@ -392,14 +392,14 @@
                         <button type="button" id="btn-base-gloss" onclick="selectBase('gloss')" class="text-left p-4 rounded-2xl border-2 border-petal-500 bg-petal-50/90 transition-all">
                             <div class="flex items-center justify-between mb-1">
                                 <span class="font-bold text-ink text-sm">Mirror-Shine Gloss</span>
-                                <span class="text-xs font-mono font-bold text-petal-600">$18.00</span>
+                                <span class="text-xs font-mono font-bold text-petal-600">$12.00</span>
                             </div>
                             <p class="text-xs text-mauve leading-relaxed">Cushiony vegan peptide glaze with non-sticky glass shine.</p>
                         </button>
                         <button type="button" id="btn-base-balm" onclick="selectBase('balm')" class="text-left p-4 rounded-2xl border-2 border-petal-200/80 hover:border-petal-300 bg-white/85 transition-all">
                             <div class="flex items-center justify-between mb-1">
                                 <span class="font-bold text-ink text-sm">Whipped Shea Balm</span>
-                                <span class="text-xs font-mono font-bold text-petal-600">$18.00</span>
+                                <span class="text-xs font-mono font-bold text-petal-600">$12.00</span>
                             </div>
                             <p class="text-xs text-mauve leading-relaxed">Cloud-soft shea &amp; murumuru butter tint for all-day hydration.</p>
                         </button>
@@ -512,9 +512,9 @@
                         <option>Sorority / Campus Event</option>
                     </select>
                     <select class="bg-petal-50/70 border border-petal-200 rounded-2xl px-4 py-3 text-xs sm:text-sm outline-none focus:border-petal-500">
-                        <option>15 – 25 Tubes ($14/tube)</option>
-                        <option>26 – 50 Tubes ($12.50/tube)</option>
-                        <option>50+ Tubes ($11/tube)</option>
+                        <option>15 – 25 Tubes ($10/tube)</option>
+                        <option>26 – 50 Tubes ($9/tube)</option>
+                        <option>50+ Tubes ($8/tube)</option>
                     </select>
                     <button type="submit" class="sm:col-span-2 bg-gradient-to-r from-petal-500 to-petal-600 hover:from-petal-600 hover:to-petal-700 text-white font-bold text-xs sm:text-sm py-3.5 rounded-full shadow-md transition-all">
                         Order Custom Party Merch
@@ -901,7 +901,7 @@
         }
 
         function updateTubePreview() {
-            const totalPrice = 18;
+            const totalPrice = 12;
             const baseShort = customState.base === 'gloss' ? 'Mirror-Shine Gloss' : 'Whipped Shea Balm';
 
             document.getElementById('preview-formula-tag').textContent = baseShort;
@@ -975,7 +975,7 @@
                 subtitle: `${displayShade} • ${scentNamesOnly}`,
                 engraving: customState.engraving,
                 hex: customState.shade.hex,
-                price: 18,
+                price: 12,
                 qty: 1
             });
             renderCart();

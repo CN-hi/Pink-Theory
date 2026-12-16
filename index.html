@@ -304,7 +304,7 @@
                             <h2 class="font-display text-2xl font-bold text-ink">Your Custom Tube</h2>
                         </div>
                         <div class="text-right">
-                            <span id="preview-price" class="font-mono text-2xl font-bold text-ink">$12.00</span>
+                            <span id="preview-price" class="font-mono text-2xl font-bold text-ink">$18.00</span>
                             <span id="preview-formula-tag" class="block text-[11px] font-mono text-petal-600 font-bold">Mirror-Shine Gloss</span>
                         </div>
                     </div>
@@ -330,9 +330,9 @@
                                     <span id="tube-brand-label" class="relative z-10 text-[8px] font-mono uppercase tracking-[0.22em] font-bold text-white">Pink Theory</span>
 
                                     <!-- Engraved Name Stamp -->
-                                    <div class="relative z-10 my-auto px-1 text-center w-full">
-                                        <span id="tube-engraving-text" class="block font-display font-bold text-xs tracking-wider uppercase break-words leading-tight text-white drop-shadow-2xs">YOUR NAME</span>
-                                    </div>
+                    <div class="relative z-10 my-auto px-1 text-center w-full">
+                        <span id="tube-engraving-text" class="block font-display font-bold text-xs tracking-wider uppercase break-words leading-tight text-white drop-shadow-2xs">BEACH BABE</span>
+                    </div>
 
                                     <span id="tube-volume-label" class="relative z-10 text-[7px] font-mono uppercase tracking-widest opacity-85 text-white">10 ML &bull; VEGAN</span>
                                 </div>
@@ -366,36 +366,42 @@
                             <strong id="summary-shade-flavor" class="text-ink text-right truncate">Pink &bull; Pineapple</strong>
                         </div>
                         <div class="flex justify-between text-mauve">
-                            <span>Engraving:</span>
-                            <strong id="summary-engraving" class="font-mono text-petal-600">"YOUR NAME"</strong>
+                            <span>Barrel Name:</span>
+                            <strong id="summary-engraving" class="font-mono text-petal-600">"BEACH BABE"</strong>
                         </div>
                     </div>
 
                     <!-- Add to Bag CTA -->
                     <button type="button" onclick="addCustomTubeToBag()" class="relative z-10 w-full bg-gradient-to-r from-petal-500 to-petal-600 hover:from-petal-600 hover:to-petal-700 text-white font-bold text-sm py-4 px-6 rounded-full shadow-lg shadow-petal-500/25 transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2.5">
                         <i data-lucide="shopping-bag" class="w-4 h-4"></i>
-                        <span>Add Custom Tube to Bag &mdash; <span id="cta-price">$12.00</span></span>
+                        <span>Add Custom Tube to Bag &mdash; <span id="cta-price">$18.00</span></span>
                     </button>
                 </div>
             </div>
 
-            <!-- RIGHT COLUMN: 5-Step Customizer -->
-            <div class="lg:col-span-7 space-y-6">
+            <!-- RIGHT COLUMN: 5-Step Customizer Controls -->
+            <div class="lg:col-span-7 space-y-5">
 
-                <!-- Step 1: Base Formula -->
+                <!-- Step 1: Choose Formula Base -->
                 <div class="frosted-panel step-card border border-white/95 rounded-[2.25rem] p-6 sm:p-7">
                     <div class="flex items-center gap-3 mb-4">
                         <span class="w-7 h-7 rounded-full bg-petal-500 text-white font-mono text-xs font-bold flex items-center justify-center">1</span>
-                        <h3 class="font-display text-xl sm:text-2xl font-bold text-ink">Choose Formula</h3>
+                        <h3 class="font-display text-xl sm:text-2xl font-bold text-ink">Choose Formula Base</h3>
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                         <button type="button" id="btn-base-gloss" onclick="selectBase('gloss')" class="text-left p-4 rounded-2xl border-2 border-petal-500 bg-petal-50/90 transition-all">
-                            <div class="font-bold text-ink text-sm mb-1">✨ Mirror-Shine Peptide Gloss</div>
-                            <p class="text-xs text-mauve leading-relaxed">Cushiony, glass-like shine with plumping peptides &amp; zero stickiness.</p>
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="font-bold text-ink text-sm">Mirror-Shine Gloss</span>
+                                <span class="text-xs font-mono font-bold text-petal-600">$18.00</span>
+                            </div>
+                            <p class="text-xs text-mauve leading-relaxed">Cushiony vegan peptide glaze with non-sticky glass shine.</p>
                         </button>
                         <button type="button" id="btn-base-balm" onclick="selectBase('balm')" class="text-left p-4 rounded-2xl border-2 border-petal-200/80 hover:border-petal-300 bg-white/85 transition-all">
-                            <div class="font-bold text-ink text-sm mb-1">🧈 Whipped Shea Butter Balm</div>
-                            <p class="text-xs text-mauve leading-relaxed">Cloud-soft, deeply hydrating lip treatment with squalane &amp; shea.</p>
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="font-bold text-ink text-sm">Whipped Shea Balm</span>
+                                <span class="text-xs font-mono font-bold text-petal-600">$18.00</span>
+                            </div>
+                            <p class="text-xs text-mauve leading-relaxed">Cloud-soft shea &amp; murumuru butter tint for all-day hydration.</p>
                         </button>
                     </div>
                 </div>
@@ -441,20 +447,17 @@
                     <div id="shape-options-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
                 </div>
 
-                <!-- Step 5: Custom Barrel Engraving -->
+                <!-- Step 5: Pick a Barrel Name (30 Options) -->
                 <div class="frosted-panel step-card border border-white/95 rounded-[2.25rem] p-6 sm:p-7">
-                    <div class="flex items-center gap-3 mb-3">
-                        <span class="w-7 h-7 rounded-full bg-petal-500 text-white font-mono text-xs font-bold flex items-center justify-center">5</span>
-                        <h3 class="font-display text-xl sm:text-2xl font-bold text-ink">Barrel Engraving</h3>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <div class="flex items-center gap-3">
+                            <span class="w-7 h-7 rounded-full bg-petal-500 text-white font-mono text-xs font-bold flex items-center justify-center">5</span>
+                            <h3 class="font-display text-xl sm:text-2xl font-bold text-ink">Pick a Barrel Name</h3>
+                        </div>
+                        <span id="selected-name-badge" class="text-xs font-mono font-bold text-petal-600 bg-petal-50 border border-petal-200 px-3 py-1 rounded-full">BEACH BABE</span>
                     </div>
-                    <p class="text-xs text-mauve mb-3">Stamp your name, initials, or signature phrase directly onto your tube (up to 14 characters).</p>
-                    <input id="engraving-input" type="text" maxlength="14" oninput="updateEngraving(this.value)" placeholder="YOUR NAME" class="w-full bg-white border border-petal-200 rounded-2xl px-4 py-3 text-sm font-mono uppercase tracking-wider outline-none focus:border-petal-500 mb-3">
-                    <div class="flex flex-wrap gap-2">
-                        <button type="button" onclick="quickEngrave('BEACH BABE')" class="text-[11px] font-mono bg-petal-50 hover:bg-petal-100 text-petal-700 border border-petal-200 px-3 py-1 rounded-full transition-colors">BEACH BABE</button>
-                        <button type="button" onclick="quickEngrave('PINK FAIRY')" class="text-[11px] font-mono bg-petal-50 hover:bg-petal-100 text-petal-700 border border-petal-200 px-3 py-1 rounded-full transition-colors">PINK FAIRY</button>
-                        <button type="button" onclick="quickEngrave('GLOSS BOSS')" class="text-[11px] font-mono bg-petal-50 hover:bg-petal-100 text-petal-700 border border-petal-200 px-3 py-1 rounded-full transition-colors">GLOSS BOSS</button>
-                        <button type="button" onclick="quickEngrave('XOXO')" class="text-[11px] font-mono bg-petal-50 hover:bg-petal-100 text-petal-700 border border-petal-200 px-3 py-1 rounded-full transition-colors">XOXO</button>
-                    </div>
+                    <p class="text-xs text-mauve mb-4">Choose from <strong>30 signature barrel names</strong> to stamp onto your custom tube.</p>
+                    <div id="barrel-names-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
                 </div>
 
             </div>
@@ -472,10 +475,10 @@
                     <span>Mix &amp; Match Menu</span>
                 </span>
                 <h2 class="font-display text-3xl sm:text-4xl font-bold text-ink leading-tight">
-                    More Unique Lip Gloss Recipes
+                    31 Signature Lip Gloss Recipes
                 </h2>
                 <p class="text-xs sm:text-sm text-mauve mt-2">
-                    Tap any of our 30 creative scent combinations below to load that exact recipe right into your Mixing Studio!
+                    Tap any of our 31 creative scent combinations below to load that exact recipe right into your Mixing Studio!
                 </p>
             </div>
 
@@ -509,9 +512,9 @@
                         <option>Sorority / Campus Event</option>
                     </select>
                     <select class="bg-petal-50/70 border border-petal-200 rounded-2xl px-4 py-3 text-xs sm:text-sm outline-none focus:border-petal-500">
-                        <option>15 – 25 Tubes ($10/tube)</option>
-                        <option>26 – 50 Tubes ($9/tube)</option>
-                        <option>50+ Tubes ($8/tube)</option>
+                        <option>15 – 25 Tubes ($14/tube)</option>
+                        <option>26 – 50 Tubes ($12.50/tube)</option>
+                        <option>50+ Tubes ($11/tube)</option>
                     </select>
                     <button type="submit" class="sm:col-span-2 bg-gradient-to-r from-petal-500 to-petal-600 hover:from-petal-600 hover:to-petal-700 text-white font-bold text-xs sm:text-sm py-3.5 rounded-full shadow-md transition-all">
                         Order Custom Party Merch
@@ -555,48 +558,8 @@
             </div>
         </div>
 
-        <div class="flex-1 overflow-y-auto">
-            <div id="cart-items-container" class="p-6 space-y-4">
-                <!-- Rendered via JS -->
-            </div>
-
-            <!-- Checkout details (submitted to Netlify Forms as "pink-theory-orders") -->
-            <form id="checkout-form" onsubmit="checkoutOrder(event)" class="hidden px-6 pb-6 space-y-3" novalidate>
-                <div class="flex items-center gap-2 pt-1">
-                    <i data-lucide="user-round" class="w-4 h-4 text-petal-600"></i>
-                    <h4 class="font-display text-lg font-bold text-ink">Your Details</h4>
-                </div>
-                <p class="hidden" aria-hidden="true">
-                    <label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
-                </p>
-                <input type="text" name="name" required autocomplete="name" placeholder="Full Name" class="w-full bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500">
-                <input type="email" name="email" required autocomplete="email" placeholder="Email Address" class="w-full bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500">
-                <input type="tel" name="phone" required autocomplete="tel" placeholder="Phone Number" class="w-full bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500">
-
-                <div class="flex items-center gap-2 pt-2">
-                    <i data-lucide="truck" class="w-4 h-4 text-petal-600"></i>
-                    <h4 class="font-display text-lg font-bold text-ink">Delivery</h4>
-                </div>
-                <div class="grid grid-cols-2 gap-2 text-xs font-bold">
-                    <label class="flex items-center gap-2 bg-petal-50/70 border border-petal-200 rounded-xl px-3 py-2.5 cursor-pointer has-[:checked]:border-petal-500 has-[:checked]:bg-petal-100/70">
-                        <input type="radio" name="delivery_method" value="Shipping" checked onchange="updateDeliveryFields()" class="accent-petal-500">
-                        <span>Ship to Me</span>
-                    </label>
-                    <label class="flex items-center gap-2 bg-petal-50/70 border border-petal-200 rounded-xl px-3 py-2.5 cursor-pointer has-[:checked]:border-petal-500 has-[:checked]:bg-petal-100/70">
-                        <input type="radio" name="delivery_method" value="Local Pickup" onchange="updateDeliveryFields()" class="accent-petal-500">
-                        <span>Local Pickup</span>
-                    </label>
-                </div>
-                <div id="shipping-fields" class="space-y-3">
-                    <input type="text" name="delivery_address" required autocomplete="street-address" placeholder="Street Address" class="w-full bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500">
-                    <div class="grid grid-cols-5 gap-2">
-                        <input type="text" name="delivery_city" required autocomplete="address-level2" placeholder="City" class="col-span-2 bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500 min-w-0">
-                        <input type="text" name="delivery_state" required autocomplete="address-level1" placeholder="State" class="col-span-1 bg-petal-50/70 border border-petal-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-petal-500 min-w-0">
-                        <input type="text" name="delivery_zip" required autocomplete="postal-code" placeholder="ZIP" class="col-span-2 bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500 min-w-0">
-                    </div>
-                </div>
-                <textarea name="delivery_notes" rows="2" placeholder="Delivery notes or event date (optional)" class="w-full bg-petal-50/70 border border-petal-200 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-petal-500 resize-none"></textarea>
-            </form>
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+            <!-- Rendered via JS -->
         </div>
 
         <div class="p-6 border-t border-petal-200 bg-white space-y-4">
@@ -620,33 +583,12 @@
                 </div>
             </div>
 
-            <button type="submit" form="checkout-form" id="checkout-btn" class="w-full bg-petal-500 hover:bg-petal-600 disabled:opacity-60 disabled:cursor-wait text-white font-bold py-4 rounded-full shadow-md transition-all flex items-center justify-center gap-2">
-                <span id="checkout-btn-label">Checkout Custom Order</span>
+            <button onclick="checkoutOrder()" class="w-full bg-petal-500 hover:bg-petal-600 text-white font-bold py-4 rounded-full shadow-md transition-all flex items-center justify-center gap-2">
+                <span>Checkout Custom Order</span>
                 <i data-lucide="arrow-right" class="w-4 h-4"></i>
             </button>
         </div>
     </aside>
-
-    <!-- Hidden form so Netlify detects "pink-theory-orders" at deploy time. Field names must match what checkoutOrder() submits. -->
-    <form name="pink-theory-orders" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
-        <input type="hidden" name="form-name" value="pink-theory-orders">
-        <input type="text" name="bot-field">
-        <input type="text" name="name">
-        <input type="email" name="email">
-        <input type="tel" name="phone">
-        <textarea name="items"></textarea>
-        <input type="text" name="item_count">
-        <input type="text" name="delivery_method">
-        <input type="text" name="delivery_address">
-        <input type="text" name="delivery_city">
-        <input type="text" name="delivery_state">
-        <input type="text" name="delivery_zip">
-        <textarea name="delivery_notes"></textarea>
-        <input type="text" name="promo_code">
-        <input type="text" name="subtotal">
-        <input type="text" name="discount">
-        <input type="text" name="total">
-    </form>
 
     <!-- Custom Toast Notification Banner -->
     <div id="toast-banner" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-ink text-shell px-5 py-3.5 rounded-full shadow-xl border border-petal-400/30 flex items-center gap-3 text-xs sm:text-sm font-medium opacity-0 pointer-events-none transition-all duration-300 translate-y-4">
@@ -692,6 +634,15 @@
             { id: 'squeeze', name: 'Squeeze Lip Tube', desc: 'Soft-touch squeeze tube with slanted glossy tip' }
         ];
 
+        const BARREL_NAMES = [
+            'BEACH BABE', 'PINK FAIRY', 'GLOSS BOSS', 'BARBIELICIOUS', 'SUN KISSED',
+            'COASTAL CUTIE', 'HONEY BUNNY', 'SUGAR PLUM', 'DREAM GIRL', 'PEACHY KEEN',
+            'BERRY SWEET', 'CHERRY BOMB', 'COCO LOCO', 'MERMAID KISS', 'ISLAND GLOW',
+            'ANGEL ENERGY', 'PINK THEORY', 'LIP SERVICE', 'GLAZE CRAZE', 'JUICY DROP',
+            'SWEETHEART', 'ROSE PETAL', 'BUBBLEGUM', 'VANILLA SKY', 'TROPICAL VIBE',
+            'GOLDEN HOUR', 'PRETTY IN PINK', 'DOLL FACE', 'SHINE BRIGHT', 'XOXO'
+        ];
+
         const GLOSS_RECIPES = [
             { num: 1, name: 'Pina Colada', scents: ['Pineapple', 'Coconut', 'Vanilla'], tint: 'from-amber-50 to-yellow-50 border-amber-200/80' },
             { num: 2, name: 'Fruit Salad', scents: ['Banana', 'Orange', 'Peach', 'Strawberry'], tint: 'from-rose-50 to-orange-50 border-rose-200/80' },
@@ -722,7 +673,8 @@
             { num: 27, name: 'Pina Banana', scents: ['Pineapple', 'Coconut', 'Banana'], tint: 'from-yellow-50 to-amber-50 border-yellow-200/80' },
             { num: 28, name: 'Fruity Cupcake', scents: ['Cake Batter', 'Strawberry', 'Blueberry', 'Lemon'], tint: 'from-rose-50 to-sky-50 border-rose-200/80' },
             { num: 29, name: 'Citrus Sunset', scents: ['Orange', 'Lemon', 'Peach'], tint: 'from-amber-50 to-orange-50 border-amber-200/80' },
-            { num: 30, name: 'Sweet Berry Butter', scents: ['Blueberry', 'Raspberry', 'Butter', 'Cotton Candy'], tint: 'from-indigo-50 to-pink-50 border-indigo-200/80' }
+            { num: 30, name: 'Sweet Berry Butter', scents: ['Blueberry', 'Raspberry', 'Butter', 'Cotton Candy'], tint: 'from-indigo-50 to-pink-50 border-indigo-200/80' },
+            { num: 31, name: 'Barbielicious Dream Drop', scents: ['Coconut', 'Cherry'], tint: 'from-pink-100 to-rose-50 border-pink-300/90' }
         ];
 
         let customState = {
@@ -731,7 +683,7 @@
             customColorText: '',
             scents: [SCENTS[0]],
             shape: SHAPES[0],
-            engraving: 'YOUR NAME'
+            engraving: BARREL_NAMES[0]
         };
 
         let cart = [];
@@ -845,6 +797,19 @@
                     <p class="text-xs text-mauve leading-relaxed">${sh.desc}</p>
                 </button>
             `).join('');
+
+            const namesGrid = document.getElementById('barrel-names-grid');
+            if (namesGrid) {
+                namesGrid.innerHTML = BARREL_NAMES.map((name, idx) => {
+                    const isSelected = customState.engraving === name;
+                    return `
+                        <button type="button" onclick="selectBarrelName(${idx})" class="flex items-center justify-between gap-1.5 px-3 py-2.5 rounded-2xl border-2 text-left transition-all ${isSelected ? 'border-petal-500 bg-petal-50 shadow-2xs' : 'border-petal-100 hover:border-petal-300 bg-white/90'}">
+                            <span class="text-[11px] font-mono font-bold text-ink truncate">${name}</span>
+                            ${isSelected ? '<span class="w-4 h-4 rounded-full bg-petal-500 text-white text-[10px] flex items-center justify-center shrink-0">✓</span>' : ''}
+                        </button>
+                    `;
+                }).join('');
+            }
         }
 
         function selectBase(type) {
@@ -925,20 +890,18 @@
             updateTubePreview();
         }
 
-        function updateEngraving(val) {
-            const clean = val.trim().toUpperCase();
-            customState.engraving = clean || 'YOUR NAME';
+        function selectBarrelName(idx) {
+            const chosen = BARREL_NAMES[idx];
+            if (!chosen) return;
+            customState.engraving = chosen;
+            const badge = document.getElementById('selected-name-badge');
+            if (badge) badge.textContent = chosen;
+            renderCustomizerControls();
             updateTubePreview();
         }
 
-        function quickEngrave(word) {
-            const input = document.getElementById('engraving-input');
-            input.value = word;
-            updateEngraving(word);
-        }
-
         function updateTubePreview() {
-            const totalPrice = 12;
+            const totalPrice = 18;
             const baseShort = customState.base === 'gloss' ? 'Mirror-Shine Gloss' : 'Whipped Shea Balm';
 
             document.getElementById('preview-formula-tag').textContent = baseShort;
@@ -1012,7 +975,7 @@
                 subtitle: `${displayShade} • ${scentNamesOnly}`,
                 engraving: customState.engraving,
                 hex: customState.shade.hex,
-                price: 12,
+                price: 18,
                 qty: 1
             });
             renderCart();
@@ -1036,12 +999,6 @@
             }
         }
 
-        function getCartTotals() {
-            const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-            const discount = promoApplied ? subtotal * 0.15 : 0;
-            return { subtotal, discount, total: subtotal - discount };
-        }
-
         function renderCart() {
             const container = document.getElementById('cart-items-container');
             const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
@@ -1055,7 +1012,7 @@
 
             if (cart.length === 0) {
                 container.innerHTML = `
-                    <div class="flex flex-col items-center justify-center text-center py-16 px-4">
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12 px-4">
                         <div class="w-16 h-16 rounded-full bg-petal-100 text-petal-500 flex items-center justify-center mb-4">
                             <i data-lucide="sparkles" class="w-7 h-7"></i>
                         </div>
@@ -1087,9 +1044,9 @@
                 `).join('');
             }
 
-            document.getElementById('checkout-form').classList.toggle('hidden', cart.length === 0);
-
-            const { subtotal, discount, total } = getCartTotals();
+            const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+            const discount = promoApplied ? subtotal * 0.15 : 0;
+            const total = subtotal - discount;
 
             document.getElementById('cart-subtotal').textContent = `$${subtotal.toFixed(2)}`;
             const discountRow = document.getElementById('discount-row');
@@ -1121,96 +1078,16 @@
             }
         }
 
-        function updateDeliveryFields() {
-            const form = document.getElementById('checkout-form');
-            const isShipping = form.elements.delivery_method.value === 'Shipping';
-            document.getElementById('shipping-fields').classList.toggle('hidden', !isShipping);
-            ['delivery_address', 'delivery_city', 'delivery_state', 'delivery_zip'].forEach(name => {
-                form.elements[name].required = isShipping;
-            });
-        }
-
-        function describeCartItems() {
-            return cart.map((item, idx) => {
-                const parts = [`${idx + 1}. ${item.title}`, item.subtitle];
-                if (item.engraving) parts.push(`Engraving: "${item.engraving}"`);
-                parts.push(`Qty ${item.qty} x $${item.price.toFixed(2)} = $${(item.price * item.qty).toFixed(2)}`);
-                return parts.join(' | ');
-            }).join('\n');
-        }
-
-        let checkoutInFlight = false;
-
-        async function checkoutOrder(e) {
-            e.preventDefault();
-            if (checkoutInFlight) return;
+        function checkoutOrder() {
             if (cart.length === 0) {
                 showToast('Add a lip gloss or balm to your bag first!');
                 return;
             }
-
-            const form = e.target;
-            updateDeliveryFields();
-            if (!form.checkValidity()) {
-                form.reportValidity();
-                showToast('Please fill in your contact and delivery details.');
-                return;
-            }
-
-            const isShipping = form.elements.delivery_method.value === 'Shipping';
-            const { subtotal, discount, total } = getCartTotals();
-            const field = name => form.elements[name].value.trim();
-
-            const body = new URLSearchParams({
-                'form-name': 'pink-theory-orders',
-                'bot-field': form.elements['bot-field'].value,
-                name: field('name'),
-                email: field('email'),
-                phone: field('phone'),
-                items: describeCartItems(),
-                item_count: String(cart.reduce((sum, item) => sum + item.qty, 0)),
-                delivery_method: form.elements.delivery_method.value,
-                delivery_address: isShipping ? field('delivery_address') : '',
-                delivery_city: isShipping ? field('delivery_city') : '',
-                delivery_state: isShipping ? field('delivery_state') : '',
-                delivery_zip: isShipping ? field('delivery_zip') : '',
-                delivery_notes: field('delivery_notes'),
-                promo_code: promoApplied ? 'PINKTUBE15' : '',
-                subtotal: `$${subtotal.toFixed(2)}`,
-                discount: `$${discount.toFixed(2)}`,
-                total: `$${total.toFixed(2)}`
-            });
-
-            const btn = document.getElementById('checkout-btn');
-            const label = document.getElementById('checkout-btn-label');
-            checkoutInFlight = true;
-            btn.disabled = true;
-            label.textContent = 'Sending Order...';
-
-            try {
-                const res = await fetch('/', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-                    body: body.toString()
-                });
-                if (!res.ok) throw new Error(`Order submission failed (${res.status})`);
-
-                cart = [];
-                promoApplied = false;
-                document.getElementById('promo-input').value = '';
-                form.reset();
-                updateDeliveryFields();
-                renderCart();
-                toggleCart(false);
-                showToast('Order received! Our lab is pouring your custom tubes.');
-            } catch (err) {
-                console.error(err);
-                showToast("Sorry, we couldn't send your order. Please try again.");
-            } finally {
-                checkoutInFlight = false;
-                btn.disabled = false;
-                label.textContent = 'Checkout Custom Order';
-            }
+            cart = [];
+            promoApplied = false;
+            renderCart();
+            toggleCart(false);
+            showToast('Order received! Our lab is pouring your custom tubes.');
         }
 
         function submitPartyInquiry(e) {
